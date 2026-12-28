@@ -1,0 +1,1026 @@
+# Mesa: OpenGL ES and EGL, drawn on the processor. Made by ..\Mesa\Config\import.py, see ..\Mesa\README.txt.
+separate
+archive
+uses LibStdCxx
+uses Newlib
+
+option -w
+option -ffunction-sections
+option -fdata-sections
+option -fno-exceptions
+option -Wa,-mrelax-relocations=no
+cpp-option -fno-rtti
+
+include ..\Mesa\Original\src\c11\impl
+include ..\Mesa\Generated\src
+include ..\Mesa\Original\src
+include ..\Mesa\Original\src\util\blake3
+include ..\Mesa\Generated\src\util
+include ..\Mesa\Original\src\util
+include ..\Mesa\Original\include
+include ..\Mesa\Generated\src\util\format
+include ..\Mesa\Original\src\util\format
+include ..\Mesa\Original\src\loader
+include ..\Mesa\Original\src\gallium\include
+include ..\Mesa\Generated\src\compiler
+include ..\Mesa\Original\src\compiler
+include ..\Mesa\Generated\src\compiler\nir
+include ..\Mesa\Original\src\compiler\nir
+include ..\Mesa\Generated\src\compiler\spirv
+include ..\Mesa\Original\src\compiler\spirv
+include ..\Mesa\Generated\src\compiler\glsl\glcpp
+include ..\Mesa\Original\src\compiler\glsl\glcpp
+include ..\Mesa\Generated\src\mesa
+include ..\Mesa\Original\src\mesa
+include ..\Mesa\Generated\src\gallium\auxiliary
+include ..\Mesa\Original\src\gallium\auxiliary
+include ..\Mesa\Generated\src\compiler\glsl
+include ..\Mesa\Original\src\compiler\glsl
+include ..\Mesa\Generated\src\mesa\glapi\shared-glapi
+include ..\Mesa\Original\src\mesa\glapi\shared-glapi
+include ..\Mesa\Original\src\mesa\main
+include ..\Mesa\Generated\src\mesa\program
+include ..\Mesa\Generated\src\mesa\glapi\glapi\gen
+include ..\Mesa\Original\src\gallium\auxiliary\util
+include ..\Mesa\Original\src\gallium\auxiliary\pipe-loader
+include ..\Mesa\Original\src\gallium\winsys
+include ..\Mesa\Original\src\gallium\drivers
+include ..\Mesa\Original\src\gallium\winsys\sw\null
+include ..\Mesa\Original\src\gallium\winsys\sw\dri
+include ..\Mesa\Original\src\gallium\winsys\sw\wrapper
+include ..\Mesa\Original\src\gallium\drivers\softpipe
+include ..\Mesa\Original\src\gallium\frontends\dri
+include ..\Mesa\Original\src\gallium\targets\dri
+include ..\Mesa\Generated\src\mesa\glapi\es2api
+include ..\Mesa\Original\src\mesa\glapi\es2api
+include ..\Mesa\Original\src\egl
+include ..\Mesa\Original\src\egl\main
+user-include ..\Mesa\Public
+
+option -DNDEBUG
+option -D_FILE_OFFSET_BITS=64
+option -D__STDC_CONSTANT_MACROS
+option -D__STDC_FORMAT_MACROS
+option -D__STDC_LIMIT_MACROS
+option -DPACKAGE_VERSION=\"26.3.3\"
+option -DHAVE_OPENGL=0
+option -DHAVE_OPENGL_ES_1=0
+option -DHAVE_OPENGL_ES_2=1
+option -DHAVE_SOFTPIPE
+option -DHAVE_SWRAST
+option -DMESA_SYSTEM_HAS_KMS_DRM=0
+option -DVIDEO_CODEC_VC1DEC=0
+option -DVIDEO_CODEC_H264DEC=0
+option -DVIDEO_CODEC_H264ENC=0
+option -DVIDEO_CODEC_H265DEC=0
+option -DVIDEO_CODEC_H265ENC=0
+option -DVIDEO_CODEC_AV1DEC=0
+option -DVIDEO_CODEC_AV1ENC=0
+option -DVIDEO_CODEC_VP9DEC=0
+option -DVIDEO_CODEC_MPEG12DEC=0
+option -DVIDEO_CODEC_JPEGDEC=0
+option -DHAVE_SURFACELESS_PLATFORM
+option -DUSE_LIBGLVND=0
+option -DHAVE_GFX_COMPUTE
+option -DGLAPI_EXPORT_PROTO_ENTRY_POINTS=1
+option -DALLOW_KCMP
+option -DMESA_DEBUG=0
+option -DHAVE___BUILTIN_BSWAP32
+option -DHAVE___BUILTIN_BSWAP64
+option -DHAVE___BUILTIN_CLZ
+option -DHAVE___BUILTIN_CLZLL
+option -DHAVE___BUILTIN_CTZ
+option -DHAVE___BUILTIN_EXPECT
+option -DHAVE___BUILTIN_FFS
+option -DHAVE___BUILTIN_FFSLL
+option -DHAVE___BUILTIN_POPCOUNT
+option -DHAVE___BUILTIN_POPCOUNTLL
+option -DHAVE___BUILTIN_UNREACHABLE
+option -DHAVE___BUILTIN_TYPES_COMPATIBLE_P
+option -DHAVE___BUILTIN_ADD_OVERFLOW
+option -DHAVE___BUILTIN_ADD_OVERFLOW_P
+option -DHAVE___BUILTIN_SUB_OVERFLOW_P
+option -DHAVE_FUNC_ATTRIBUTE_CONST
+option -DHAVE_FUNC_ATTRIBUTE_FLATTEN
+option -DHAVE_FUNC_ATTRIBUTE_MALLOC
+option -DHAVE_FUNC_ATTRIBUTE_PURE
+option -DHAVE_FUNC_ATTRIBUTE_UNUSED
+option -DHAVE_FUNC_ATTRIBUTE_WARN_UNUSED_RESULT
+option -DHAVE_FUNC_ATTRIBUTE_WEAK
+option -DHAVE_FUNC_ATTRIBUTE_FORMAT
+option -DHAVE_FUNC_ATTRIBUTE_PACKED
+option -DHAVE_FUNC_ATTRIBUTE_RETURNS_NONNULL
+option -DHAVE_FUNC_ATTRIBUTE_ALIAS
+option -DHAVE_FUNC_ATTRIBUTE_NORETURN
+option -DHAVE_FUNC_ATTRIBUTE_OPTIMIZE
+option -DHAVE_FUNC_ATTRIBUTE_COLD
+option -DHAVE_FUNC_ATTRIBUTE_VISIBILITY
+option -DHAVE_UINT128
+option -DHAVE_REALLOCARRAY
+option -DHAVE_FMEMOPEN
+option -DUSE_SSE41
+option -DHAVE___BUILTIN_IA32_CLFLUSHOPT
+option -DUSE_GCC_ATOMIC_BUILTINS
+option -DHAS_SCHED_H
+option -DHAVE_CET_H
+option -DHAVE_PTHREAD_NP_H
+option -DHAVE_POLL_H
+option -DHAVE_STRTOF
+option -DHAVE_MKOSTEMP
+option -DHAVE_STRTOK_R
+option -DHAVE_SECURE_GETENV
+option -DHAVE_SYSCONF
+option -DHAVE_SC_PHYS_PAGES
+option -DHAVE_GNU_QSORT_R
+option -DHAVE_STRUCT_TIMESPEC
+option -DHAVE_POSIX_MEMALIGN
+option -DHAVE_DIRENT_D_TYPE
+option -DHAVE_STRTOD_L
+option -DHAVE_PTHREAD
+option -DDRAW_LLVM_AVAILABLE=0
+option -DAMD_LLVM_AVAILABLE=0
+option -DGALLIVM_USE_ORCJIT=0
+option -DTHREAD_SANITIZER=0
+option -DHAVE_DRI
+option -DHAVE_DRI2
+option -DHAVE_RENDERDOC_INTEGRATION=0
+option -fno-math-errno
+option -fno-trapping-math
+option -mno-direct-extern-access
+option -D_GNU_SOURCE
+option -D__TediOS__
+
+source ..\Mesa\Original\src\c11\impl\threads_posix.c -std=c11
+source ..\Mesa\Original\src\c11\impl\time.c -std=c11
+source ..\Mesa\Original\src\compiler\glsl\ast_array_index.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ast_expr.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ast_function.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ast_to_hir.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ast_type.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\builtin_functions.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\builtin_types.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\builtin_variables.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_detect_function_recursion.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_atomics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_functions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_interface_blocks.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_uniform_blocks.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_uniform_initializers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_uniforms.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_varyings.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_link_xfb.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_linker.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_atomics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_blend_equation_advanced.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_buffers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_discard_flow.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_images.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_named_interface_blocks.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_packed_varyings.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_samplers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_samplers_as_deref.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\gl_nir_lower_xfb_varying.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\glcpp\pp.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\glsl_parser_extras.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\glsl_symbol_table.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\glsl_to_nir.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\hir_field_selection.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_basic_block.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_builder.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_clone.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_constant_expression.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_expression_flattening.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_function.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_function_detect_recursion.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_hierarchical_visitor.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_hv_accept.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_print_visitor.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_rvalue_visitor.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_validate.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\ir_variable_refcount.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\linker_util.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_builtins.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_instructions.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_jumps.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_mat_op_to_vec.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_packing_builtins.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_precision.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_subroutine.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_vec_index_to_cond_assign.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\lower_vector_derefs.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_algebraic.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_dead_builtin_variables.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_dead_code.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_flatten_nested_if_blocks.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_function_inlining.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_if_simplification.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_minmax.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_rebalance_tree.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\opt_tree_grafting.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\propagate_invariance.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\serialize.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\shader_cache.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl\string_to_uint_map.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\glsl_types.c -std=c11
+source ..\Mesa\Original\src\compiler\nir\nir.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_builder.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_builtin_builder.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_clip_cull_distance_io_utils.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_clone.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_control_flow.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_convert_address_format.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_deref.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_divergence_analysis.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_dominance.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_dominance_lca.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_fixup_is_exported.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_format_convert.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_from_ssa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_functions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_gather_info.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_gather_output_deps.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_gather_tcs_info.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_gather_types.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_gather_xfb_info.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_gs_count_vertices.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_inline_sysval.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_inline_uniforms.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_instr_set.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_io_add_xfb_info.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_legacy.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_linking_helpers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_liveness.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_loop_analyze.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_abort.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_alpha.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_alu.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_alu_width.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_amul.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_array_deref_of_vec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_atomics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_atomics_to_ssbo.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_bit_size.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_bitmap.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_blend.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_bool_to_float.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_bool_to_int32.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_calls_to_builtins.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_cl_images.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_clamp_color_outputs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_clip.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_clip_disable.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_clip_halfz.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_const_arrays_to_uniforms.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_continue_constructs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_convert_alu_types.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_cooperative_matrix.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_discard_if.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_double_ops.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_explicit_io.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_fb_read.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_flatshade.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_floats.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_flrp.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_fp16_conv.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_frag_coord_to_pixel_coord.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_fragcolor.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_fragcoord_wtrans.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_frexp.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_global_vars_to_local.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_goto_ifs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_gs_intrinsics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_halt_to_return.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_helper_writes.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_idiv.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_image.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_image_atomics_to_global.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_indirect_derefs_to_if_else_trees.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_input_attachments.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_int64.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_int_to_float.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_interpolation.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_io.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_io_array_vars_to_elements.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_io_indirect_loads.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_io_to_scalar.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_io_vars_to_scalar.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_io_vars_to_temporaries.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_is_helper_invocation.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_load_const_to_scalar.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_locals_to_regs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_mediump.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_mem_access_bit_sizes.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_memcpy.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_memory_model.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_multiview.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_non_uniform_access.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_packing.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_passthrough_edgeflags.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_patch_vertices.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_phis_to_scalar.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_pntc_ytransform.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_point_size.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_point_smooth.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_poly_line_smooth.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_printf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_readonly_images_to_tex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_reg_intrinsics_to_ssa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_returns.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_robust_access.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_sample_shading.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_samplers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_scratch.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_scratch_to_var.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_shader_calls.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_single_sampled.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_ssbo.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_subgroups.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_system_values.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_sysvals_to_varyings.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_task_shader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_terminate_to_demote.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_tess_coord_z.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_tex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_tex_shadow.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_texcoord_replace.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_texcoord_replace_late.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_two_sided_color.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_ubo_vec4.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_undef_to_zero.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_uniforms_to_ubo.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_var_copies.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_variable_initializers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_vars_to_ssa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_vec3_to_vec4.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_vec_to_regs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_view_index_to_device_index.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_viewport_transform.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_workgroup_size.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_wpos_center.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_wpos_ytransform.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_wrmasks.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_lower_xfb_to_stores.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_metadata.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_mod_analysis.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_move_output_stores_to_end.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_move_vec_src_uses_to_dest.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_normalize_cubemap_coords.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_normalize_sin_cos.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_access.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_barriers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_barycentric.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_call.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_clip_cull_const.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_combine_stores.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_comparison_pre.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_constant_folding.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_copy_prop_vars.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_copy_propagate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_cse.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_dce.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_dead_cf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_dead_write_vars.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_find_array_copies.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_fp_math_ctrl.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_frag_coord_to_pixel_coord.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_fragdepth.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_gcm.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_generate_bfi.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_group_loads.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_idiv_const.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_if.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_intrinsics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_large_constants.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_licm.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_load_skip_helpers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_load_store_vectorize.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_loop.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_loop_unroll.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_memcpy.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_move.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_move_discards_to_top.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_move_to_top.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_mqsad.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_non_uniform_access.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_offsets.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_peephole_select.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_phi_precision.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_phi_to_bool.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_preamble.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_ray_queries.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_reassociate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_reassociate_bfi.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_rematerialize_compares.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_remove_phis.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_scalar_array_vars_to_vec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_shared_vars_to_subgroup.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_shrink_stores.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_shrink_vectors.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_sink.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_uadd_carry.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_undef.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_uniform_atomics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_uniform_subgroup.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_uub.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_varyings.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_vectorize.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_vectorize_io.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_opt_vectorize_io_vars.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_passthrough_gs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_passthrough_tcs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_phi_builder.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_print.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_propagate_invariant.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_range_analysis.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_recompute_io_bases.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_remove_dead_variables.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_remove_outputs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_remove_tex_shadow.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_repair_ssa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_scale_fdiv.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_schedule.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_search.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_separate_merged_clip_cull_io.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_serialize.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_shader_bisect.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_split_64bit_vec3_and_vec4.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_split_conversions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_split_per_member_structs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_split_var_copies.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_split_vars.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_sweep.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_to_lcssa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_trivialize_registers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_unlower_io_to_vars.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_use_dominance.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_validate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\nir\nir_worklist.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\shader_enums.c -std=c11
+source ..\Mesa\Original\src\compiler\spirv\gl_spirv.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\spirv_to_nir.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_alu.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_amd.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_cfg.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_cmat.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_constants.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_debug.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_glsl450.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_opencl.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_structured_cfg.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_subgroup.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\compiler\spirv\vtn_variables.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\egl\drivers\dri2\egl_dri2.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\drivers\dri2\platform_device.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\drivers\dri2\platform_surfaceless.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglapi.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglarray.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglconfig.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglconfigdebug.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglcontext.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglcurrent.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\egldevice.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\egldisplay.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglglobals.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglimage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\egllog.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglsurface.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\egl\main\eglsync.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DBUILT_WITH_ASAN=0 -D_EGL_NATIVE_PLATFORM=_EGL_PLATFORM_SURFACELESS
+source ..\Mesa\Original\src\gallium\auxiliary\cso_cache\cso_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\cso_cache\cso_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\cso_cache\cso_hash.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_fs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_gs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_mesh.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_mesh_prim.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_aaline.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_aapoint.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_clip.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_cull.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_flatshade.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_offset.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_stipple.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_twoside.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_unfilled.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_user_cull.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_util.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_validate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_vbuf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_wide_line.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pipe_wide_point.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_prim_assembler.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_emit.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_fetch.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_fetch_shade_emit.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_fetch_shade_pipeline.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_mesh_pipeline.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_post_vs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_so_emit.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_util.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_pt_vsplit.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_tess.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_vertex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_vs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_vs_exec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\draw\draw_vs_variant.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_ddebug\dd_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_ddebug\dd_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_ddebug\dd_screen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_ddebug\dd_util.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_noop\noop_pipe.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_noop\noop_state.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_trace\tr_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_trace\tr_dump.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_trace\tr_dump_state.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_trace\tr_screen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_trace\tr_texture.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\driver_trace\tr_video.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\font.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_cpu.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_cpufreq.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_diskstat.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_driver_query.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_fps.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_nic.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\hud\hud_sensors_temp.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\indices\u_primconvert.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\nir\nir_draw_helpers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\nir\nir_to_tgsi.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\nir\tgsi_to_nir.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipe-loader\pipe_loader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipe-loader\pipe_loader_sw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_buffer_fenced.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_bufmgr_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_bufmgr_debug.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_bufmgr_mm.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_bufmgr_slab.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\pipebuffer\pb_validate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\rtasm\rtasm_execmem.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\rtasm\rtasm_x86sse.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_aa_point.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_build.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_dump.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_dynamic_indexing.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_exec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_from_mesa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_info.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_iterate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_parse.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_point_sprite.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_sanity.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_scan.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_strings.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_text.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_transform.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_two_side.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_ureg.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_util.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\tgsi\tgsi_vpos.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\translate\translate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\translate\translate_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\translate\translate_generic.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\translate\translate_sse.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_async_debug.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_bitmask.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_blitter.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_debug_describe.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_debug_flush.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_debug_image.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_debug_refcnt.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_draw_quad.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_driconf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_dump_defines.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_dump_state.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_framebuffer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_gen_mipmap.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_handle_table.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_helpers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_index_modify.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_live_shader_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_log.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_prim.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_prim_restart.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_pstipple.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_resource.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_sample_positions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_sampler.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_screen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_simple_shaders.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_split_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_suballoc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_surface.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_tests.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_texture.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_threaded_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_tile.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_trace_gallium.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_transfer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_transfer_helper.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_upload_mgr.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_vbuf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\util\u_vertex_state_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_codec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_compositor.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_compositor_cs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_compositor_gfx.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_compositor_proc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_csc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_deint_filter.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_deint_filter_cs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_mpeg12_bitstream.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_proc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_vertex_buffers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\auxiliary\vl\vl_video_buffer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_buffer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_clear.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_compute.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_draw_arrays.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_fence.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_flush.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_fs_exec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_image.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_prim_vbuf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_quad_blend.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_quad_depth_test.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_quad_fs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_quad_pipe.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_query.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_screen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_setup.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_blend.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_clip.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_derived.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_image.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_rasterizer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_sampler.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_shader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_so.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_surface.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_state_vertex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_surface.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_tex_sample.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_tex_tile_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_texture.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\drivers\softpipe\sp_tile_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri2.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri_drawable.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri_helpers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri_query_renderer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri_screen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\dri_util.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\drisw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\frontends\dri\kopper_stubs.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\targets\dri\dri_target.c -std=c11 -DGALLIUM_SOFTPIPE -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\winsys\sw\dri\dri_sw_winsys.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\winsys\sw\null\null_sw_winsys.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\gallium\winsys\sw\wrapper\wrapper_sw_winsys.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\loader\loader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DUSE_DRICONF
+source ..\Mesa\Original\src\loader\loader_dri_helper.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DUSE_DRICONF
+source ..\Mesa\Original\src\mesa\glapi\es2api\libgles2_public.c -std=c11
+source ..\Mesa\Original\src\mesa\glapi\shared-glapi\core.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DMAPI_MODE_SHARED_GLAPI
+source ..\Mesa\Original\src\mesa\main\accum.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\api_arrayelt.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\api_trace_helpers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\arbprogram.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\arrayobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\atifragshader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\attrib.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\barrier.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\bbox.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\blend.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\blit.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\bufferobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\buffers.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\clear.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\clip.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\compute.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\condrender.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\conservativeraster.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\copyimage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\debug.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\debug_output.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\depth.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\dlist.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\draw_validate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\drawpix.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\drawtex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\enable.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\errors.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\es1_conversion.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\eval.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\extensions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\extensions_table.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\externalobjects.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\fbobject.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\feedback.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\ff_fragment_shader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\ffvertex_prog.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\fog.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\format_utils.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\formatquery.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\formats.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\framebuffer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\genmipmap.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\get.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\getstring.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glformats.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glspirv.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_bufferobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_draw_unroll.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_get.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_list.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_pixels.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_shaderobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\glthread_varray.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\hash.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\hint.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\image.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\light.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\lines.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\matrix.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\mesh_shader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\mipmap.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\multisample.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\objectlabel.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\pack.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\pbo.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\performance_monitor.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\performance_query.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\pipelineobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\pixel.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\pixelstore.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\pixeltransfer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\points.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\polygon.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\program_binary.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\program_resource.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\querymatrix.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\queryobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\rastpos.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\readpix.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\renderbuffer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\robustness.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\samplerobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\scissor.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\shader_query.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\shaderapi.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\shaderimage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\shaderobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\shared.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\spirv_capabilities.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\spirv_extensions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\sse_minmax.c -std=c11 -msse4.1
+source ..\Mesa\Original\src\mesa\main\state.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\stencil.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\syncobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress_bptc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress_cpal.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress_etc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress_fxt1.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress_rgtc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texcompress_s3tc.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texenv.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texgen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texgetimage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\teximage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texobj.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texparam.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texstate.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texstorage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texstore.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\texturebindless.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\textureview.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\transformfeedback.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\uniform_query.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\uniforms.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\varray.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\version.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\main\viewport.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\math\m_eval.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\math\m_matrix.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\arbprogparse.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_instruction.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_parameter.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_parameter_layout.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_print.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_statevars.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\prog_to_nir.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\program.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\program_parse_extra.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\program\symbol_table.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atifs_to_nir.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_array.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_atomicbuf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_blend.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_clip.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_constbuf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_depth.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_framebuffer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_image.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_msaa.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_pixeltransfer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_rasterizer.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_sampler.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_scissor.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_shader.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_stipple.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_storagebuf.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_tess.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_texture.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_atom_viewport.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_bitmap.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_clear.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_copyimage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_drawpixels.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_drawtex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_eglimage.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_feedback.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_flush.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_rasterpos.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_readpixels.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_cb_texture.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_copytex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_debug.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_draw_feedback.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_draw_hw_select.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_extensions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_format.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_gen_mipmap.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_glsl_to_nir.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_interop.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_manager.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_builtins.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_alpha_test.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_builtin.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_drawpixels.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_fog.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_point_size_mov.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_position_invariant.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_nir_lower_tex_src_plane.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_pbo.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_pbo_compute.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_program.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_sampler_view.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_scissor.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_shader_cache.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_texcompress_compute.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\state_tracker\st_texture.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_context.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_exec.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_exec_api.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_exec_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_exec_eval.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_minmax_index.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_noop.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_save.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_save_api.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_save_draw.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\mesa\vbo\vbo_save_loopback.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Original\src\util\anon_file.c -std=c11
+source ..\Mesa\Original\src\util\bitscan.c -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3.c -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3_avx2_x86-64_unix.S -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3_avx512_x86-64_unix.S -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3_dispatch.c -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3_portable.c -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3_sse2_x86-64_unix.S -std=c11
+source ..\Mesa\Original\src\util\blake3\blake3_sse41_x86-64_unix.S -std=c11
+source ..\Mesa\Original\src\util\blob.c -std=c11
+source ..\Mesa\Original\src\util\build_id.c -std=c11
+source ..\Mesa\Original\src\util\cache_ops_x86.c -std=c11
+source ..\Mesa\Original\src\util\cache_ops_x86_clflushopt.c -std=c11 -mclflushopt
+source ..\Mesa\Original\src\util\cnd_monotonic.c -std=c11
+source ..\Mesa\Original\src\util\compress.c -std=c11
+source ..\Mesa\Original\src\util\crc32.c -std=c11
+source ..\Mesa\Original\src\util\dag.c -std=c11
+source ..\Mesa\Original\src\util\disk_cache.c -std=c11
+source ..\Mesa\Original\src\util\disk_cache_os.c -std=c11
+source ..\Mesa\Original\src\util\double.c -std=c11
+source ..\Mesa\Original\src\util\fast_idiv_by_const.c -std=c11
+source ..\Mesa\Original\src\util\float8.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_bptc.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_etc.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_fxt1.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_latc.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_other.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_rgtc.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_s3tc.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_tests.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_unpack_neon.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_yuv.c -std=c11
+source ..\Mesa\Original\src\util\format\u_format_zs.c -std=c11
+source ..\Mesa\Original\src\util\fossilize_db.c -std=c11
+source ..\Mesa\Original\src\util\futex.c -std=c11
+source ..\Mesa\Original\src\util\half_float.c -std=c11
+source ..\Mesa\Original\src\util\hash_table.c -std=c11
+source ..\Mesa\Original\src\util\helpers.c -std=c11
+source ..\Mesa\Original\src\util\log.c -std=c11
+source ..\Mesa\Original\src\util\lut.c -std=c11
+source ..\Mesa\Original\src\util\memstream.c -std=c11
+source ..\Mesa\Original\src\util\mesa-blake3.c -std=c11
+source ..\Mesa\Original\src\util\mesa_cache_db.c -std=c11
+source ..\Mesa\Original\src\util\mesa_cache_db_multipart.c -std=c11
+source ..\Mesa\Original\src\util\os_file.c -std=c11
+source ..\Mesa\Original\src\util\os_file_notify.c -std=c11
+source ..\Mesa\Original\src\util\os_memory_fd.c -std=c11
+source ..\Mesa\Original\src\util\os_misc.c -std=c11
+source ..\Mesa\Original\src\util\os_socket.c -std=c11
+source ..\Mesa\Original\src\util\os_time.c -std=c11
+source ..\Mesa\Original\src\util\pb_slab.c -std=c11
+source ..\Mesa\Original\src\util\perf\u_trace.c -std=c11
+source ..\Mesa\Original\src\util\ralloc.c -std=c11
+source ..\Mesa\Original\src\util\rand_xor.c -std=c11
+source ..\Mesa\Original\src\util\range_minimum_query.c -std=c11
+source ..\Mesa\Original\src\util\rb_tree.c -std=c11
+source ..\Mesa\Original\src\util\register_allocate.c -std=c11
+source ..\Mesa\Original\src\util\rgtc.c -std=c11
+source ..\Mesa\Original\src\util\rwlock.c -std=c11
+source ..\Mesa\Original\src\util\set.c -std=c11
+source ..\Mesa\Original\src\util\simple_mtx.c -std=c11
+source ..\Mesa\Original\src\util\slab.c -std=c11
+source ..\Mesa\Original\src\util\softfloat.c -std=c11
+source ..\Mesa\Original\src\util\sparse_array.c -std=c11
+source ..\Mesa\Original\src\util\streaming-load-memcpy.c -std=c11 -msse4.1
+source ..\Mesa\Original\src\util\string_buffer.c -std=c11
+source ..\Mesa\Original\src\util\strndup.c -std=c11
+source ..\Mesa\Original\src\util\strtod.c -std=c11
+source ..\Mesa\Original\src\util\texcompress_astc.cpp -std=c++17
+source ..\Mesa\Original\src\util\texcompress_astc_luts.cpp -std=c++17
+source ..\Mesa\Original\src\util\texcompress_astc_luts_wrap.cpp -std=c++17
+source ..\Mesa\Original\src\util\thread_sched.c -std=c11
+source ..\Mesa\Original\src\util\u_atomic.c -std=c11
+source ..\Mesa\Original\src\util\u_call_once.c -std=c11
+source ..\Mesa\Original\src\util\u_cpu_detect.c -std=c11
+source ..\Mesa\Original\src\util\u_debug.c -std=c11
+source ..\Mesa\Original\src\util\u_debug_memory.c -std=c11
+source ..\Mesa\Original\src\util\u_debug_stack.c -std=c11
+source ..\Mesa\Original\src\util\u_debug_symbol.c -std=c11
+source ..\Mesa\Original\src\util\u_dl.c -std=c11
+source ..\Mesa\Original\src\util\u_dynarray.c -std=c11
+source ..\Mesa\Original\src\util\u_hash_table.c -std=c11
+source ..\Mesa\Original\src\util\u_idalloc.c -std=c11
+source ..\Mesa\Original\src\util\u_math.c -std=c11
+source ..\Mesa\Original\src\util\u_mm.c -std=c11
+source ..\Mesa\Original\src\util\u_printf.c -std=c11
+source ..\Mesa\Original\src\util\u_process.c -std=c11
+source ..\Mesa\Original\src\util\u_qsort.cpp -std=c++17
+source ..\Mesa\Original\src\util\u_queue.c -std=c11
+source ..\Mesa\Original\src\util\u_range_remap.c -std=c11
+source ..\Mesa\Original\src\util\u_shader_variant_cache.c -std=c11
+source ..\Mesa\Original\src\util\u_string.c -std=c11
+source ..\Mesa\Original\src\util\u_thread.c -std=c11
+source ..\Mesa\Original\src\util\u_vector.c -std=c11
+source ..\Mesa\Original\src\util\u_worklist.c -std=c11
+source ..\Mesa\Original\src\util\vl_zscan_data.c -std=c11
+source ..\Mesa\Original\src\util\vma.c -std=c11
+source ..\Mesa\Original\src\util\xmlconfig.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0 -DWITH_XMLCONFIG=0 -DSYSCONFDIR=\"c:/etc\" -DDATADIR=\"c:/share\"
+source ..\Mesa\Generated\src\compiler\builtin_types.c -std=c11
+source ..\Mesa\Generated\src\compiler\glsl\glcpp\glcpp-lex.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\glsl\glcpp\glcpp-parse.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\glsl\glsl_lexer.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\glsl\glsl_parser.cpp -std=c++17 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\nir\nir_constant_expressions.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\nir\nir_intrinsics.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\nir\nir_opcodes.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\nir\nir_opt_algebraic.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\spirv\spirv_info.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\compiler\spirv\vtn_gather_types.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\gallium\auxiliary\draw_nir_lower_opcodes.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\gallium\auxiliary\tr_util.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\gallium\auxiliary\u_indices_gen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\gallium\auxiliary\u_tracepoints.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\gallium\auxiliary\u_unfilled_gen.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\format_fallback.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\api_exec_init.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\api_trace.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\enums.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated0.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated1.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated2.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated3.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated4.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated5.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated6.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\marshal_generated7.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\glapi\glapi\gen\unmarshal_table.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\program\lex.yy.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\mesa\program\program_parse.tab.c -std=c11 -DXXH_FORCE_ALIGN_CHECK=0 -DXXH_FORCE_MEMORY_ACCESS=0
+source ..\Mesa\Generated\src\util\format\u_format_table.c -std=c11
+source ..\Mesa\Generated\src\util\format_srgb.c -std=c11

@@ -1,0 +1,9 @@
+# Shows what OpenGL ES draws. See SourcesFile.h of ApplicationBuilder.
+link-option --gc-sections
+link-option -s
+
+cpp-option -std=c++23
+option -fno-exceptions
+
+source ..\GlesTest\Source\Cube.cpp
+cpp-option -fno-rtti

@@ -1,0 +1,6 @@
+# Checks OpenGL ES. See SourcesFile.h of ApplicationBuilder.
+link-option --gc-sections
+link-option -s
+
+cpp-option -std=c++23
+option -fno-exceptions
