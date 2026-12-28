@@ -10,5 +10,8 @@ python -m mesonbuild.mesonmain setup "%~2" "%~1" --cross-file "%~dp0cross.ini" -
 	-Dzlib=disabled -Dlmsensors=disabled -Dvideo-codecs= -Dbuild-tests=false || EXIT /B 1
 REM The compiler does not know -pthread: the threads of TediOS are in Newlib.
 python -c "import sys; p=sys.argv[1]; t=open(p).read(); open(p,'w').write(t.replace(' \"-pthread\"', '').replace(' -pthread ', ' '))" "%~2\build.ninja"
-REM The one thing that fails is the linking of the shared libraries, which TediOS does not use.
+REM The first time, the file that flex makes does not compile: it says that C++ is C of 1999.
+ninja -C "%~2" -k 0 >NUL
+python -c "import sys; p=sys.argv[1]; t=open(p,'rb').read(); open(p,'wb').write(t.replace(b'#define __STDC_VERSION__ 199901', b''))" "%~2\src\compiler\glsl\glsl_lexer.cpp"
+REM The one thing that fails now is the linking of the shared libraries, which TediOS does not use.
 ninja -C "%~2" -k 0
