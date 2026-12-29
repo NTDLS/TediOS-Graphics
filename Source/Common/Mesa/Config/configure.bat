@@ -2,8 +2,9 @@
 REM Configures and builds Mesa with meson on the PC, for import.py. Only for another version of Mesa: the build of TediOS does not use this.
 REM   configure.bat <the source tree of Mesa> <the directory for the build> <the directory with meson and ninja, as unpacked from their wheels>
 SETLOCAL
+IF NOT DEFINED TOOLS SET TOOLS=C:\tOSBuildTools
 SET PYTHONPATH=%~3
-SET PATH=%~3\ninja-1.13.2.data\scripts;%PATH%;C:\msys64\usr\bin
+SET PATH=%~3\ninja-1.13.2.data\scripts;%TOOLS%\python311;%TOOLS%\msys64\usr\bin;%PATH%
 python -m mesonbuild.mesonmain setup "%~2" "%~1" --cross-file "%~dp0cross.ini" --buildtype=release --default-library=static --wrap-mode=nodownload ^
 	-Dgallium-drivers=softpipe -Dvulkan-drivers= -Dplatforms= -Degl=enabled -Degl-native-platform=surfaceless -Dopengl=false -Dgles1=disabled ^
 	-Dgles2=enabled -Dglx=disabled -Dgbm=disabled -Dllvm=disabled -Dshader-cache=disabled -Dxmlconfig=disabled -Dexpat=disabled -Dzstd=disabled ^
