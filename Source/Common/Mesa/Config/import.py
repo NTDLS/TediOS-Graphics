@@ -99,7 +99,7 @@ def main(source, build):
         shutil.rmtree(os.path.join(MESA, name), ignore_errors=True)
     for path in wanted:
         copy(path, place(path))
-    # The flex of MSYS2 says that C++ is C of 1999, which the headers of TediOS then believe.
+    # The flex of MSYS2 says that C++ is C of 1999, which the headers of TightOS then believe.
     lexer = os.path.join(MESA, 'Generated', 'src', 'compiler', 'glsl', 'glsl_lexer.cpp')
     with open(lexer, 'rb') as file:
         text = file.read()

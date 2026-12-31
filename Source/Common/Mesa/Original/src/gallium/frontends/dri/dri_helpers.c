@@ -20,7 +20,7 @@
  * OTHER DEALINGS IN THE SOFTWARE.
  */
 
-#ifndef __TediOS__
+#ifndef __TightOS__
 #include <dlfcn.h>
 #endif
 #include "drm-uapi/drm_fourcc.h"

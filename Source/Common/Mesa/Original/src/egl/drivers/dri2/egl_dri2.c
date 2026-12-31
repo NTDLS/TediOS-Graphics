@@ -26,7 +26,7 @@
  *    Kristian Høgsberg <krh@bitplanet.net>
  */
 
-#ifndef __TediOS__
+#ifndef __TightOS__
 #include <dlfcn.h>
 #endif
 #include <errno.h>

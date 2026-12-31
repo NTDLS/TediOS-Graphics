@@ -4,4 +4,4 @@ version:
   name: "GlesTest"
   publisher: "NetworkDLS"
   description: "Draws with OpenGL, for testing."
-  url: "https://github.com/NTDLS/TediOS-Graphics"
+  url: "https://github.com/NTDLS/TightOS-Graphics"

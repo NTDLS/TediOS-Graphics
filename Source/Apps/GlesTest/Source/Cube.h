@@ -3,7 +3,7 @@
 #define _CUBE_H_
 ////////////////////////////////////////////////////////////////////////////////////////////////////////
 /*
-    A cube that turns, drawn with OpenGL ES into a buffer that is not on the screen: EGL has no forms of TediOS, the application shows the pixels itself.
+    A cube that turns, drawn with OpenGL ES into a buffer that is not on the screen: EGL has no forms of TightOS, the application shows the pixels itself.
 */
 ////////////////////////////////////////////////////////////////////////////////////////////////////////
 

@@ -148,7 +148,7 @@ option -fno-math-errno
 option -fno-trapping-math
 option -mno-direct-extern-access
 option -D_GNU_SOURCE
-option -D__TediOS__
+option -D__TightOS__
 
 source ..\Mesa\Original\src\c11\impl\threads_posix.c -std=c11
 source ..\Mesa\Original\src\c11\impl\time.c -std=c11

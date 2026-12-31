@@ -30,7 +30,7 @@
 #include <xf86drm.h>
 #endif
 
-#ifndef __TediOS__
+#ifndef __TightOS__
 #include <dlfcn.h>
 #endif
 #include <fcntl.h>

@@ -26,7 +26,7 @@
  *    Rob Clark <robclark@freedesktop.org>
  */
 
-#ifndef __TediOS__
+#ifndef __TightOS__
 #include <dlfcn.h>
 #endif
 #include <errno.h>
@@ -912,7 +912,7 @@ loader_open_driver_lib(const char *driver_name,
    if (search_paths == NULL)
       search_paths = default_search_path;
 
-#ifdef __TediOS__
+#ifdef __TightOS__
    return NULL;
 #else
    void *driver = NULL;

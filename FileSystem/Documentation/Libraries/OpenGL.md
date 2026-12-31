@@ -12,7 +12,7 @@ There are no forms in EGL here. An application draws into a buffer (a "pbuffer")
 1. `eglGetDisplay(EGL_DEFAULT_DISPLAY)` and `eglInitialize()`.
 2. `eglChooseConfig()` with `EGL_SURFACE_TYPE, EGL_PBUFFER_BIT`.
 3. `eglCreatePbufferSurface()`, `eglCreateContext()` and `eglMakeCurrent()`.
-4. Draw, then `glReadPixels()`. The first line is the bottom one, and each pixel is red, green, blue and alpha. An `Image` of TediOS wants the top line
+4. Draw, then `glReadPixels()`. The first line is the bottom one, and each pixel is red, green, blue and alpha. An `Image` of TightOS wants the top line
    first and `0xAARRGGBB`.
 
 `Source/Apps/GlesTest/Source/Cube.cpp` does all of this.

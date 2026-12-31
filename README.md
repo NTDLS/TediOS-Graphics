@@ -1,6 +1,6 @@
-# TediOS-Graphics
+# TightOS-Graphics
 
-OpenGL ES and EGL for [TediOS](https://github.com/NTDLS/TediOS-System), from Mesa.
+OpenGL ES and EGL for [TightOS](https://github.com/NTDLS/TightOS-System), from Mesa.
 
 | Directory | What is in it |
 |---|---|
@@ -11,5 +11,5 @@ OpenGL ES and EGL for [TediOS](https://github.com/NTDLS/TediOS-System), from Mes
 
 ## Building
 
-`Build.bat` here builds the applications. `BuildEverything.bat` of TediOS-System, which has to be next to this repository, puts them on the images.
+`Build.bat` here builds the applications. `BuildEverything.bat` of TightOS-System, which has to be next to this repository, puts them on the images.
 How to use the library: [FileSystem/Documentation/Libraries/OpenGL.md](FileSystem/Documentation/Libraries/OpenGL.md).

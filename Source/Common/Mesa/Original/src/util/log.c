@@ -32,7 +32,7 @@
 #include "util/u_process.h"
 #include "util/u_debug.h"
 
-#if DETECT_OS_POSIX && !defined(__TediOS__)
+#if DETECT_OS_POSIX && !defined(__TightOS__)
 #include <syslog.h>
 #include "util/u_process.h"
 #endif
@@ -169,7 +169,7 @@ mesa_log_init_once(void)
    }
 #endif
 
-#if DETECT_OS_POSIX && !defined(__TediOS__)
+#if DETECT_OS_POSIX && !defined(__TightOS__)
    if (mesa_log_control & MESA_LOG_CONTROL_SYSLOG)
       openlog(util_get_process_name(), LOG_NDELAY | LOG_PID, LOG_USER);
 #endif
@@ -317,7 +317,7 @@ logger_file(enum mesa_log_level level,
       free(msg);
 }
 
-#if DETECT_OS_POSIX && !defined(__TediOS__)
+#if DETECT_OS_POSIX && !defined(__TightOS__)
 
 static inline int
 level_to_syslog(enum mesa_log_level l)
@@ -453,7 +453,7 @@ mesa_log_v(enum mesa_log_level level, const char *tag, const char *format,
                   va_list va);
    } loggers[] = {
       { MESA_LOG_CONTROL_FILE, logger_file },
-#if DETECT_OS_POSIX && !defined(__TediOS__)
+#if DETECT_OS_POSIX && !defined(__TightOS__)
       { MESA_LOG_CONTROL_SYSLOG, logger_syslog },
 #endif
 #if DETECT_OS_ANDROID

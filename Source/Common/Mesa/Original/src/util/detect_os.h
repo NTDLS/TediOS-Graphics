@@ -15,7 +15,7 @@
 #ifndef DETECT_OS_H
 #define DETECT_OS_H
 
-#if defined(__TediOS__)
+#if defined(__TightOS__)
 #define DETECT_OS_POSIX 1
 #endif
 
