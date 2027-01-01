@@ -11,5 +11,5 @@ OpenGL ES and EGL for [TightOS](https://github.com/NTDLS/TightOS-System), from M
 
 ## Building
 
-`Build.bat` here builds the applications. `BuildImages.bat` of TightOS-System, which has to be next to this repository, puts them on the images.
+`Build.bat` here builds the applications. `BuildImages.bat` of TightOS-Build, next to this repository and TightOS-System, puts them on the images.
 How to use the library: [FileSystem/Documentation/Libraries/OpenGL.md](FileSystem/Documentation/Libraries/OpenGL.md).
