@@ -1,6 +1,6 @@
 @ECHO OFF
 REM Builds the OpenGL applications, with the libraries of TightOS that they need. The results go to FileSystem. TightOS is where TIGHTOS_SYSTEM says, or else in the
-REM directory TightOS-System next to this one: BuildEverything.bat there makes the images.
+REM directory TightOS-System next to this one: BuildImages.bat there makes the images.
 REM   Build.bat          Compiles only what has changed.
 REM   Build.bat debug    The Debug build instead of Release. It goes to Obj\Debug\FileSystem.
 REM   Build.bat clean    Compiles everything in here again. Also after debug: Build.bat debug clean
